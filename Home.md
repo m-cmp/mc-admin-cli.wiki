@@ -1,1 +1,1 @@
-[Docker‐Compose 작성 관련](https://github.com/m-cmp/mc-admin-cli/wiki/Docker%E2%80%90Compose-set)
+[Docker‐Compose 작성 관련](https://github.com/m-cmp/mc-admin-cli/wiki/Docker%E2%80%90Compose-%EC%9E%91%EC%84%B1-%EA%B4%80%EB%A0%A8)
