@@ -1,1 +1,1 @@
-Welcome to the mc-admin-cli wiki!
+[Docker‐Compose set](https://github.com/m-cmp/mc-admin-cli/wiki/Docker%E2%80%90Compose-set)
