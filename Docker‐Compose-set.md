@@ -7,8 +7,8 @@
 
 ### 각 Framework docker 현황
 Framework별로 docker 이미지 및 **docker 이미지 기반 실행 가이드** 필요 함.   
-- mc-infra-connector : ? < mc-infra-manager 안에 포함이 되는 것인지 >
-- mc-infra-manager : ? < cb-tumblebug에는 dockerfile이 있음. tumblebug을 바라봐야 하는지 >
+- mc-infra-connector : cb-spider 이미지로 구축 예정
+- mc-infra-manager : cb-tumblebug 이미지로 구축 예정
 - mc-data-manager : dockerfile(X)
 - mc-across-service-manager : dockerfile(X)
 - mc-application-manager : dockerfile(X)
@@ -17,6 +17,10 @@ Framework별로 docker 이미지 및 **docker 이미지 기반 실행 가이드*
 - mc-observability : dockerfile(X)
 - mc-cost-optimizer : dockerfile(X)
 - mc-web-console : dockerfile(O)
+
+
+### 제안사항
+현재 **docker 이미지가 없는 프레임워크가 너무 많으며** 빠른 통합 개발을 위해 정식 Release가 아닌 **테스트가 가능한 수준의 기능이 개발될 때마다** "dev"등의 태깅을 사용해서 Dev용 docker 이미지도 빠르게 배포되면 좋을 것 같습니다.
 
 ---
 ### 1. Docker-Compose 관리 개요
