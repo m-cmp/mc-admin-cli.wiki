@@ -6,8 +6,7 @@
 ```
 
 ### 각 Framework docker 현황
-Framework별로 docker 이미지 및 **docker 이미지 기반 실행 가이드** 필요 함.   
-**cb-spider와 cb-tumblebug을 제외하면 Docker 이미지를 제공하는 프레임워크는 없음.**   
+Framework별로 docker 이미지 및 **docker 이미지 기반 실행 가이드** 필요 함.     
 - [mc-infra-connector](https://github.com/m-cmp/mc-infra-connector) : cb-spider 이미지로 구축 예정
 - [mc-infra-manager](https://github.com/m-cmp/mc-infra-manager) : cb-tumblebug 이미지로 구축 예정
 - [mc-data-manager](https://github.com/m-cmp/mc-data-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
@@ -22,9 +21,16 @@ Dockerfile(O) / Docker-Compose(O)
 Dockerfile(O) / Docker-Compose(O)
 
 
+
+### 현재 상황
+- cb-spider와 cb-tumblebug을 제외하면 **docker 이미지가 제공되는 프레임워크가 없음**
+
 ### 제안사항
-현재는 main 브랜치에 V태그가 달릴 때에만 docker hub에 도커 이미지가 만들어지고 있는데 **docker 이미지가 없는 프레임워크가 너무 많으며** 빠른 통합 개발을 위해 정식 Release가 아닌 **테스트가 가능한 수준의 기능이 개발될 때마다** "dev"등의 태깅을 사용해서 Dev용 docker 이미지도 빠르게 배포되면 좋을 것 같습니다.
-또는 테스트 가능한 수준의 기능이 추가될 때에도 V태그를 이용해서 버전을 올리거나 정책을 정하면 좋을 것 같습니다. (일부 Framework들은 빠른 주기로 docker 이미지가 배포되고 있음)
+- 빠른 시일 내에 **Docker 이미지 및 Docker 이미지 기반 실행 Guide 제공**
+- cb-tumblebug처럼 PR(커밋) 단위의 edge 버전 Docker 이미지 제공   
+  (예시) [continuous-integration.yaml](https://github.com/cloud-barista/cb-tumblebug/blob/main/.github/workflows/continuous-integration.yaml) / 
+[continuous-delivery.yaml](https://github.com/cloud-barista/cb-tumblebug/blob/main/.github/workflows/continuous-delivery.yaml)
+
 
 
 ---
