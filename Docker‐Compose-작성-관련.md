@@ -11,8 +11,10 @@ Framework별로 docker 이미지 및 **docker 이미지 기반 실행 가이드*
 - [mc-infra-manager](https://github.com/m-cmp/mc-infra-manager) : cb-tumblebug 이미지로 구축 예정
 - [mc-data-manager](https://github.com/m-cmp/mc-data-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
 - [mc-across-service-manager](https://github.com/m-cmp/mc-across-service-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
-- [mc-application-manager](https://github.com/m-cmp/mc-application-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
-- [mc-workflow-manager](https://github.com/m-cmp/mc-workflow-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
+- [mc-application-manager](https://github.com/m-cmp/mc-application-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.   
+Dockerfile(**?**) <-- 검증 필요할 듯
+- [mc-workflow-manager](https://github.com/m-cmp/mc-workflow-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.   
+Dockerfile(O)
 - [mc-iam-manager](https://github.com/m-cmp/mc-iam-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.   
 Dockerfile(O) / Docker-Compose(O)
 - [mc-observability](https://github.com/m-cmp/mc-observability) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
