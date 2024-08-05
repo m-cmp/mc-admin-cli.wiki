@@ -9,13 +9,13 @@
 Framework별로 docker 이미지 및 **docker 이미지 기반 실행 가이드** 필요 함.   
 - [mc-infra-connector](https://github.com/m-cmp/mc-infra-connector) : cb-spider 이미지로 구축 예정
 - [mc-infra-manager](https://github.com/m-cmp/mc-infra-manager) : cb-tumblebug 이미지로 구축 예정
-- [mc-data-manager](https://github.com/m-cmp/mc-data-manager) : dockerfile(X)
-- [mc-across-service-manager](https://github.com/m-cmp/mc-across-service-manager) : dockerfile(X)
-- [mc-application-manager](https://github.com/m-cmp/mc-application-manager) : dockerfile(X)
-- [mc-workflow-manager](https://github.com/m-cmp/mc-workflow-manager) : dockerfile(X)
+- [mc-data-manager](https://github.com/m-cmp/mc-data-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
+- [mc-across-service-manager](https://github.com/m-cmp/mc-across-service-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
+- [mc-application-manager](https://github.com/m-cmp/mc-application-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
+- [mc-workflow-manager](https://github.com/m-cmp/mc-workflow-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
 - [mc-iam-manager](https://github.com/m-cmp/mc-iam-manager) : dockerfile(O)
-- [mc-observability](https://github.com/m-cmp/mc-observability) : dockerfile(X)
-- [mc-cost-optimizer](https://github.com/m-cmp/mc-cost-optimizer) : dockerfile(X)
+- [mc-observability](https://github.com/m-cmp/mc-observability) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
+- [mc-cost-optimizer](https://github.com/m-cmp/mc-cost-optimizer) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
 - [mc-web-console](https://github.com/m-cmp/mc-web-console) : dockerfile(O)
 
 
