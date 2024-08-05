@@ -36,12 +36,15 @@ Dockerfile(O) / Docker-Compose(O)
 [continuous-delivery.yaml](https://github.com/cloud-barista/cb-tumblebug/blob/main/.github/workflows/continuous-delivery.yaml)
 
 
+### 최종 docker-compose.yaml
+최종 파일 : [docker-compose.yaml](https://github.com/m-cmp/mc-admin-cli/blob/main/conf/docker/docker-compose.yaml)   
+위 [docker-compose.yaml](https://github.com/m-cmp/mc-admin-cli/blob/main/conf/docker/docker-compose.yaml) 파일의 내용을 참고해서 각 프레임워크의 메인테너분들은 **잘 못되었거나 추가**되어야 할 내용들을 알려 주세요.
 
 ---
 ### 1. Docker-Compose 관리 개요
 - 각 framework에서 docker 이미지와 **docker 이미지 기반 실행 방법**을 제공한다.
-- Admin-Cli 에서 각 framework의 docker 가이드 기반으로 docker-compose를 작성 후 readyz api로 1차 테스트를 진행한다.
-
+- Admin-Cli 에서 각 framework의 docker 가이드 기반으로 docker-compose를 작성 후 readyz api로 1차 테스트를 진행한다.   
+최종 파일 : [docker-compose.yaml](https://github.com/m-cmp/mc-admin-cli/blob/main/conf/docker/docker-compose.yaml)
 
 ### 2. 로드맵
 - 취합 ( ~ 8월 첫째주)
