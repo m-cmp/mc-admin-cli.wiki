@@ -24,7 +24,9 @@ Dockerfile(O) / Docker-Compose(O)
 
 ### 현재 상황
 - cb-spider와 cb-tumblebug을 제외하면 **docker 이미지가 제공되는 프레임워크가 없음**
+- 각 Framework의 구동 및 연계 설정 파악이 너무 힘듭니다.
 
+   
 ### 제안사항
 - 빠른 시일 내에 **Docker 이미지 및 Docker 이미지 기반 실행 Guide 제공**
 - cb-tumblebug처럼 PR(커밋) 단위의 edge 버전 Docker 이미지 제공   
