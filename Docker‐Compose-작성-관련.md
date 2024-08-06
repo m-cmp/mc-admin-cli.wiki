@@ -61,7 +61,7 @@ Framework별로 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) �
 - 각 Framework의 변경에 따른 Docker-Compose 변경이 필요할 때 메인테이너 분들은 변경 사항을 [Docker Compose 작성 관련 토론및 취합](https://github.com/m-cmp/mc-admin-cli/issues/6) 이슈 글에 알려 주세요.      
 
 ### 2. 로드맵
-- 취합 ( ~ 8월 첫째주)
+- 취합 ( ~ 8월 첫째주)   
   [Docker Compose 작성 관련 토론및 취합](https://github.com/m-cmp/mc-admin-cli/issues/6) 
     - 각 Framework에서 dockerfile 및 docker 이미지 제공 시점 공지
     - 각 framework에서 설정 가이드 제공 시점 공지
