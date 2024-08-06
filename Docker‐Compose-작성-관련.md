@@ -10,6 +10,7 @@
    https://github.com/m-cmp/mc-admin-cli/blob/main/conf/docker/docker-compose.yaml
 
 3. 각 Framework 담당자는 2.에서 만들어진 docker-compose.yaml 파일을 보고 함께 보완
+   토론 : https://github.com/m-cmp/mc-admin-cli/issues/6
 ```
 
 ### 각 Framework docker 현황
