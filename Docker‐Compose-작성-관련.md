@@ -6,7 +6,7 @@
 ```
 
 ### 각 Framework docker 현황
-Framework별로 docker 이미지 및 **docker 이미지 기반 실행 가이드** 필요 함.     
+Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 실행 가이드** 필요 함.     
 - [mc-infra-connector](https://github.com/m-cmp/mc-infra-connector) : cb-spider 이미지로 구축 예정
 - [mc-infra-manager](https://github.com/m-cmp/mc-infra-manager) : cb-tumblebug 이미지로 구축 예정
 - [mc-data-manager](https://github.com/m-cmp/mc-data-manager) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
