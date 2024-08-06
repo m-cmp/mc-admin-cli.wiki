@@ -20,7 +20,7 @@ Framework별로 docker 이미지 및 **docker 이미지 기반 실행 가이드*
 - [mc-observability](https://github.com/m-cmp/mc-observability) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
 - [mc-cost-optimizer](https://github.com/m-cmp/mc-cost-optimizer) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
 - [mc-web-console](https://github.com/m-cmp/mc-web-console) : Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.   
-Dockerfile(O) / Docker-Compose(O)   
+[Dockerfile](https://github.com/m-cmp/mc-web-console/blob/main/Dockerfile)(O) / [Docker-compose.yml](https://github.com/m-cmp/mc-web-console/blob/main/scripts/docker-compose.yml)(O)   
    --> Docker 이미지가 제공되면 Docker-Compose기반으로 어느 정도 작업은 가능할 듯.
 
 
