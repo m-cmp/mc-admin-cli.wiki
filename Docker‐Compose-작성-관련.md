@@ -2,7 +2,14 @@
 
 
 ```
-- 각 Framework에서 제공하는 docker 정보 기반으로 Docker-Compose를 구성 및 테스트
+1. 각 Framework 담당자는 README 또는 별도의 문서에 ETRI Docker Hub 기반 Docker 이미지와
+   내부에서 사용하는 연계된 Docker 이미지(예:MySQL) 기반으로 구동하는 방법에 대한 가이드를 제공.
+   ETRI Docker Hub : https://hub.docker.com/u/cloudbaristaorg
+
+2. 메가존은 제공된 각 가이드 기반으로 docker-compose.yaml 파일을 구성 및 테스트
+   https://github.com/m-cmp/mc-admin-cli/blob/main/conf/docker/docker-compose.yaml
+
+3. 각 Framework 담당자는 2.에서 만들어진 docker-compose.yaml 파일을 보고 함께 보완
 ```
 
 ### 각 Framework docker 현황
